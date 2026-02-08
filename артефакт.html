@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Економіка Японії</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #c21500 0%, #ffc500 100%);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::before {
+            content: "🇯🇵";
+            font-size: 80px;
+            position: absolute;
+            top: 10px;
+            right: 30px;
+            opacity: 0.3;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #c21500;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #ffc500;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #c21500;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+
+        .stat {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 10px 0;
+        }
+
+        .industries {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .industry-tag {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            transition: background 0.3s ease;
+        }
+
+        .industry-tag:hover {
+            background: #c21500;
+        }
+
+        .fact-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #d63031;
+        }
+
+        .challenges {
+            background: #ffe5e5;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .challenges ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .challenges li {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Економіка Японії</h1>
+            <p class="subtitle">Третя найбільша економіка світу</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>Ключові показники</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>ВВП</h3>
+                        <div class="stat">$4.2 трлн</div>
+                        <p>Номінальний ВВП (2023)</p>
+                    </div>
+                    <div class="card">
+                        <h3>ВВП на душу населення</h3>
+                        <div class="stat">$33,800</div>
+                        <p>Високий рівень життя</p>
+                    </div>
+                    <div class="card">
+                        <h3>Населення</h3>
+                        <div class="stat">125 млн</div>
+                        <p>Старіння населення</p>
+                    </div>
+                    <div class="card">
+                        <h3>Безробіття</h3>
+                        <div class="stat">2.5%</div>
+                        <p>Один з найнижчих у світі</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Провідні галузі економіки</h2>
+                <div class="industries">
+                    <span class="industry-tag">🚗 Автомобілебудування</span>
+                    <span class="industry-tag">🤖 Робототехніка</span>
+                    <span class="industry-tag">💻 Електроніка</span>
+                    <span class="industry-tag">🏭 Машинобудування</span>
+                    <span class="industry-tag">⚡ Високі технології</span>
+                    <span class="industry-tag">🔬 Фармацевтика</span>
+                    <span class="industry-tag">🎮 Ігрова індустрія</span>
+                    <span class="industry-tag">🏦 Фінансові послуги</span>
+                </div>
+
+                <div class="fact-box">
+                    <strong>Цікавий факт:</strong> Японія є світовим лідером у виробництві автомобілів. Toyota, Honda, Nissan і Mazda входять до топ-10 світових автовиробників.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Сильні сторони</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>🎯 Інновації</h3>
+                        <p>Лідер у патентах та дослідженнях. Високі інвестиції в R&D (близько 3.3% ВВП).</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏭 Виробництво</h3>
+                        <p>Високоякісне промислове виробництво з акцентом на точність і надійність.</p>
+                    </div>
+                    <div class="card">
+                        <h3>📊 Експорт</h3>
+                        <p>Потужний експортний сектор: автомобілі, електроніка, обладнання.</p>
+                    </div>
+                    <div class="card">
+                        <h3>💼 Корпорації</h3>
+                        <p>Глобальні бренди: Sony, Panasonic, Canon, Hitachi, Mitsubishi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Виклики</h2>
+                <div class="challenges">
+                    <ul>
+                        <li><strong>Старіння населення:</strong> Найшвидше старіюче суспільство у світі створює тиск на пенсійну систему</li>
+                        <li><strong>Державний борг:</strong> Один з найвищих у світі (понад 260% ВВП)</li>
+                        <li><strong>Дефляція:</strong> Тривалі періоди низької інфляції та економічної стагнації</li>
+                        <li><strong>Енергетична залежність:</strong> Імпорт майже всіх енергоресурсів</li>
+                        <li><strong>Скорочення робочої сили:</strong> Зменшення кількості працездатного населення</li>
+                        <li><strong>Конкуренція з Китаєм:</strong> Зростаюча регіональна економічна конкуренція</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Економічна модель</h2>
+                <p>Японія має змішану економіку з високим рівнем розвитку. Після Другої світової війни країна пережила "економічне диво", перетворившись з розореної держави на другу (а нині третю) економіку світу.</p>
+                
+                <div class="fact-box">
+                    <strong>Унікальна система:</strong> Японська економічна модель характеризується тісною співпрацею між урядом та бізнесом, довготерміновою зайнятістю, системою кейрецу (промислових груп) та культурою кайдзен (постійного вдосконалення).
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Майбутні перспективи</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>🌱 Зелена енергетика</h3>
+                        <p>Інвестиції в відновлювані джерела енергії та водневі технології</p>
+                    </div>
+                    <div class="card">
+                        <h3>🤖 Автоматизація</h3>
+                        <p>Розвиток робототехніки для компенсації браку робочої сили</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌏 Діджиталізація</h3>
+                        <p>Модернізація цифрової інфраструктури та електронного уряду</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Економіка Японії залишається однією з найбільш інноваційних та технологічно розвинених у світі</p>
+        </div>
+    </div>
+</body>
+</html>
